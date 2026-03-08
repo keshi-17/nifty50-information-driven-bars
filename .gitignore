@@ -1,0 +1,15 @@
+historicaldata/
+bhavcopy_raw/
+bhavcopy_nifty50_master.csv
+NIFTY50_Daily_OHLCV_5Y.csv
+tradable_equity.csv
+MW-NIFTY-50-06-Mar-2026.csv
+project_March 7, 2026.csv
+*.docx
+*.pdf
+bhavcopy.py
+new.py
+zerodha.py
+__pycache__/
+*.pyc
+.env
